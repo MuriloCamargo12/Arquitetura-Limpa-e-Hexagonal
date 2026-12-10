@@ -1,0 +1,43 @@
+{
+  "name": "arquitetura",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "test": "jest",
+    "migrate:make": "knex migrate:make --knexfile src/adaptadores/db/knex/knexfile.js",
+    "migrate:up": "knex migrate:latest --knexfile src/adaptadores/db/knex/knexfile.js",
+    "migrate:down": "knex migrate:rollback --knexfile src/adaptadores/db/knex/knexfile.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "@types/uuid": "^10.0.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "dependencies": {
+    "@types/axios": "^0.9.36",
+    "axios": "^1.22.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "knex": "^3.3.0",
+    "mysql2": "^3.26.1",
+    "pg": "^8.23.1",
+    "uuid": "^11.1.1"
+  }
+}
